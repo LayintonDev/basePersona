@@ -1,0 +1,32 @@
+{
+  "name": "@basepersona/indexer",
+  "version": "1.0.0",
+  "description": "BasePersona Event Indexer - Listens to blockchain events and indexes to database",
+  "main": "src/index.ts",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "start": "node dist/index.js",
+    "build": "tsc",
+    "test": "jest"
+  },
+  "keywords": [
+    "basepersona",
+    "indexer",
+    "base",
+    "blockchain"
+  ],
+  "author": "BasePersona Team",
+  "license": "MIT",
+  "dependencies": {
+    "ethers": "^6.9.0",
+    "dotenv": "^16.3.1",
+    "@supabase/supabase-js": "^2.39.0",
+    "winston": "^3.11.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.3.3",
+    "@types/node": "^20.10.5",
+    "tsx": "^4.7.0",
+    "nodemon": "^3.0.2"
+  }
+}
